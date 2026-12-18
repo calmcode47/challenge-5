@@ -4,8 +4,6 @@
 
 Occasio is a GenAI-assisted planning workspace for weddings, milestone birthdays, anniversaries, and community events. It creates a practical planning brief with a budget, date-based timeline, vendor safety checklist, personalized ideas, and risk flags, then lets the user keep working in the existing tactile planning workspace.
 
-**Live application:** [Vercel frontend](https://frontend-five-ruby-77.vercel.app) · [Render API](https://occasio-api.onrender.com/) · [API health](https://occasio-api.onrender.com/api/v1/health)
-
 ## Challenge alignment
 
 - **Smart, contextual assistant:** event type, date, headcount, budget, venue, and access requirements directly shape each plan.
